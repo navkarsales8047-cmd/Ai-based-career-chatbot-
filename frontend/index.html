@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f7fb">
+    <meta name="description" content="Practical, supportive AI guidance for your next career step.">
+    <title>Career Compass - AI Career Guidance</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="/" aria-label="Career Compass home">
+          <span class="brand-mark" aria-hidden="true">C</span>
+          <span>career<span class="brand-light">compass</span></span>
+        </a>
+        <span class="privacy-note"><span class="status-dot"></span> Your key stays on the server</span>
+      </header>
+
+      <section class="chat-layout" aria-label="Career guidance chat">
+        <div class="intro">
+          <p class="eyebrow">A little clarity goes a long way</p>
+          <h1>Find your next<br><span>right step.</span></h1>
+          <p class="intro-copy">A career conversation to help you explore what’s possible and make a plan that feels like yours.</p>
+          <div class="guide-note">
+            <span class="guide-icon" aria-hidden="true">✳</span>
+            <p>Start wherever you are. There’s no perfect question.</p>
+          </div>
+          <p class="disclaimer">Messages are sent to Gemini to generate replies and aren’t saved by this app. Don’t share sensitive personal details. Verify important advice.</p>
+        </div>
+
+        <section class="chat-card" aria-label="Chat with your career guide">
+          <header class="chat-header">
+            <div class="guide-avatar" aria-hidden="true">✳</div>
+            <div class="guide-heading">
+              <h2>Your career guide</h2>
+              <p><span class="status-dot"></span> Here to help you think it through</p>
+            </div>
+            <button class="reset-button" id="reset-chat" type="button" aria-label="Start a new conversation" title="Start a new conversation">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M6 7l1 14h10l1-14M9 7V4h6v3"></path></svg>
+            </button>
+          </header>
+
+          <div class="conversation" id="conversation" aria-live="polite" aria-label="Conversation">
+            <div class="welcome" id="welcome">
+              <p class="welcome-title">What’s on your mind?</p>
+              <p class="welcome-copy">Pick a starting point or tell me what you’re figuring out.</p>
+              <div class="suggestions">
+                <button type="button" class="suggestion">I’m not sure what career fits me</button>
+                <button type="button" class="suggestion">What skills should I learn next?</button>
+                <button type="button" class="suggestion">Help me prepare for an interview</button>
+              </div>
+            </div>
+            <div class="messages" id="messages"></div>
+          </div>
+
+          <form class="composer" id="chat-form">
+            <label class="sr-only" for="message-input">Your career question</label>
+            <textarea id="message-input" name="message" rows="1" maxlength="4000" placeholder="Tell me what you’re thinking about..." required></textarea>
+            <button class="send-button" id="send-button" type="submit" aria-label="Send message">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 14-7-5 14-2-6-7-1Zm7 1 4-5"></path></svg>
+            </button>
+            <p class="composer-hint">Enter to send <span aria-hidden="true">·</span> Shift + Enter for a new line</p>
+          </form>
+        </section>
+      </section>
+
+      <footer class="page-footer">
+        <span>Take what helps. Leave what doesn’t.</span>
+        <span>Thoughtful guidance, one step at a time.</span>
+      </footer>
+    </main>
+  </body>
+</html>
